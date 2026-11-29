@@ -23,8 +23,8 @@ field before Kamaji refuses it.
 
 ## Requirements
 
-- Freelens 2.0.0 or a later 2.x (extension API v2). Freelens 1.x needs
-  version 1.0.0 of the extension.
+- Freelens 2.1.0 or a later 2.x (extension API v2). Freelens 2.0 needs
+  version 2.0.1 of the extension, and Freelens 1.x version 1.0.0.
 - [Kamaji](https://kamaji.clastix.io) on the cluster, with its CRDs
   (`kamaji.clastix.io/v1alpha1`). On a cluster without them, the pages of the
   extension say that Kamaji was not detected.
